@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pytorch/Lec_12_Transfer-learning-fashion-mnist-pytorch-gpu.md",
+                "file": "Pytorch/Lec_13_Pytorch-rnn-based-qa-system.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec_12_Transfer-learning-fashion-mnist-pytorch-gpu"
+              "title": "Lec_13_Pytorch-rnn-based-qa-system"
             }
           }
         ]
@@ -191,8 +191,9 @@
   },
   "active": "99c9fe5115b6cb54",
   "lastOpenFiles": [
-    "Pytorch/Lec_11_cnn-fashion-mnist-pytorch-gpu.md",
     "Pytorch/Lec_12_Transfer-learning-fashion-mnist-pytorch-gpu.md",
+    "Pytorch/Lec_13_Pytorch-rnn-based-qa-system.md",
+    "Pytorch/Lec_11_cnn-fashion-mnist-pytorch-gpu.md",
     "Pytorch/Lec_10.1_hyperparameter_tuning_the_ANN_using_optuna.md",
     "Pytorch/Lec_10.0_Optuna.md",
     "Pytorch",
